@@ -325,6 +325,7 @@ Skills that ship with Claude Code or are maintained by Anthropic.
 
 ## Workflow & Automation
 
+- [buy-me-a-car](https://github.com/DaizeDong/buy-me-a-car) - End-to-end used-car pre-purchase workflow with multi-site research, mass dealer outreach, Gmail cron monitoring, OTD negotiation with market-data anchors, CARFAX analysis, and dossier PDF generation across all 50 US states plus DC.
 - [git-workflow](https://github.com/anthropics/skills) - Implements git workflows with branching strategies, commit conventions, and merge/rebase policies.
 - [commit-message](https://github.com/anthropics/skills) - Generates conventional commit messages by analyzing staged changes with proper type, scope, and description.
 - [planning-with-files](https://github.com/OthmanAdi/planning-with-files) - Implements persistent markdown-based planning with task tracking, progress updates, and structured workflows.
